@@ -34,7 +34,7 @@
 - [x] Na webu je alespoň **1 tabulka** s hlavičkou `<th>`
 - [x] Tabulka má alespoň **3 sloupce a 4 řádky** s daty
 - [x] Tabulka dává smysl, porovnává více položek se stejnými vlastnostmi
-- [ ] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
+- [x] V tabulce je alespoň jednou použitý `rowspan` **nebo** `colspan`
 
 > 💡 Tip: tabulka se hodí na menu s cenami, postavy a jejich vlastnosti, díly seriálu, otevírací dobu… Dlouhý text o jedné věci do tabulky nepatří, ten patří do odstavce.
 
@@ -43,15 +43,15 @@
 > - `colspan` (přes více **sloupců**): nadpis *Statistiky* nad sloupci síla / rychlost / životy, řádek *Řada 2* přes celou šířku tabulky, poznámka *Zavřeno* přes všechny časy v otevírací době
 
 ### Odkazy
-- [ ] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
-- [ ] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
-- [ ] Alespoň **1 odkaz na e-mail** (`mailto:`)
-- [ ] Všechny odkazy fungují, žádný nevede „do prázdna“
+- [x] Na každé stránce je **stejná navigace** s odkazy na všechny stránky webu
+- [x] Alespoň **2 odkazy na jiné weby**, které se otevřou v nové záložce (`target="_blank"`)
+- [x] Alespoň **1 odkaz na e-mail** (`mailto:`)
+- [x] Všechny odkazy fungují, žádný nevede „do prázdna“
 
 ### Obrázky
-- [ ] Na webu jsou alespoň **2 obrázky** (`<img>`)
-- [ ] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
-- [ ] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
+- [x] Na webu jsou alespoň **2 obrázky** (`<img>`)
+- [x] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
+- [x] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
 - [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
