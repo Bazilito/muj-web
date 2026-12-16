@@ -52,7 +52,7 @@
 - [x] Na webu jsou alespoň **2 obrázky** (`<img>`)
 - [x] Každý obrázek má atribut `alt` s krátkým popisem, co na něm je
 - [x] Obrázky jsou uložené ve složce `img/` a v kódu na ně vede relativní cesta (`img/logo.png`)
-- [ ] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
+- [x] Obrázky se zobrazují i na GitHub Pages, nejen na tvém počítači
 
 > 💡 Tip: GitHub Pages rozlišuje velká a malá písmena. `Logo.PNG` a `logo.png` jsou pro něj dva různé soubory. Pojmenovávej obrázky malými písmeny bez diakritiky a mezer.
 
