@@ -59,8 +59,8 @@
 ### Validace
 Prohlížeč ti zobrazí stránku, i když je v ní chyba. Jiné prohlížeče, vyhledávače nebo čtečky pro nevidomé si s ní ale nemusí poradit. Proto se HTML kontroluje **validátorem**.
 
-- [ ] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
-- [ ] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
+- [x] Zkontroluj **všechny stránky** ve validátoru: [validator.w3.org](https://validator.w3.org/#validate_by_upload)
+- [x] Oprav všechny chyby (**Error**), aby validátor u každé stránky hlásil, že je v pořádku
 
 ---
 
@@ -74,10 +74,10 @@ Obě věci jsme v hodině neprobírali. Zjisti si sám, jak fungují. Odkazy na 
 
 Tagy `<video>` a `<audio>` jsme v hodině neprobírali. Vyber si **jeden z nich**, zjisti si sám, jak se používá, a vlož ho na web (třeba trailer, ukázku písničky, znělku seriálu…).
 
-- [ ] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
-- [ ] Přehrávač má ovládací prvky (play, pauza, hlasitost)
-- [ ] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
-- [ ] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
+- [x] Na jedné stránce je vložené video (`<video>`) **nebo** audio (`<audio>`)
+- [x] Přehrávač má ovládací prvky (play, pauza, hlasitost)
+- [x] Soubor je uložený ve složce `media/` a má **maximálně 25 MB**
+- [x] Nad tagem je v kódu **komentář**, ve kterém jednou větou vysvětlíš, co dělá atribut `controls` a co by se stalo bez něj
 
 Příklad:
 ```html
@@ -93,8 +93,8 @@ Příklad:
 
 Stránku jde rozdělit na části i tagy, které popisují, **co** daná část je.
 
-- [ ] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
-- [ ] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
+- [x] Každá stránka je rozdělená na `<header>`, `<nav>`, `<main>` a `<footer>`
+- [x] Na `index.html` je nad `<header>` **komentář**, ve kterém 1–2 větami vysvětlíš, k čemu tyto elementy jsou, když stránka vypadá stejně i bez nich
 
 > 📖 Kde hledat: [Struktura dokumentu a webu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents) nebo [HTML Semantic Elements (W3Schools)](https://www.w3schools.com/html/html5_semantic_elements.asp)
 
@@ -114,9 +114,9 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 > 📖 [Odkazy na části dokumentu (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links#linking_to_specific_parts_of_a_document)
 
 ### 🥇 Vlastní chybová stránka 404
-- [ ] Vytvoř soubor `404.html`, který se zobrazí, když někdo zadá adresu stránky, která na tvém webu neexistuje
-- [ ] Stránka má stejnou navigaci jako ostatní a odkaz zpět na úvod
-- [ ] Vyzkoušej to na GitHub Pages: za adresu svého webu napiš třeba `/neexistuje.html`
+- [x] Vytvoř soubor `404.html`, který se zobrazí, když někdo zadá adresu stránky, která na tvém webu neexistuje
+- [x] Stránka má stejnou navigaci jako ostatní a odkaz zpět na úvod
+- [x] Vyzkoušej to na GitHub Pages: za adresu svého webu napiš třeba `/neexistuje.html`
 
 > 📖 [Vlastní stránka 404 pro GitHub Pages (GitHub Docs)](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site)
 
@@ -124,10 +124,10 @@ Stránku jde rozdělit na části i tagy, které popisují, **co** daná část 
 
 ## 🏁 Odevzdání
 
-- [ ] Všechny body základu a challenge jsou odškrtnuté
-- [ ] Vše je commitnuté a pushnuté na GitHub
-- [ ] Web běží na GitHub Pages
-- [ ] Poslední commit je označený tagem `v1`
+- [x] Všechny body základu a challenge jsou odškrtnuté
+- [x] Vše je commitnuté a pushnuté na GitHub
+- [x] Web běží na GitHub Pages
+- [x] Poslední commit je označený tagem `v1`
 
 Jak vytvořit tag ve VS Code najdeš v [návodu](00-navod-github.md#️-označení-verze-tagem-konec-milníku).
 
